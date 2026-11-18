@@ -3,7 +3,6 @@
 ### Project
 - [[Home]]
 - [[Project Introduction]]
-- [[Team Members and Contributions]]
 
 ### Setup & Usage
 - [[Installation and Setup]]
