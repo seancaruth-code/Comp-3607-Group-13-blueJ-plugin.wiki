@@ -21,7 +21,7 @@ The plugin focuses on collecting programming-session telemetry within the BlueJ 
 
 The planned telemetry includes project activity, editor interactions, compilation activity, program execution, session information and report generation.
 
-Intended Users
+##Intended Users
 
 The intended users include students, developers, instructors, and researchers interested in analyzing programming activity and development processes within BlueJ.
 
