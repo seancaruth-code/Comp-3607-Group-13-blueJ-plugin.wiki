@@ -16,6 +16,3 @@ The BlueJ Telemetry Plugin is a Java extension designed to collect and analyze t
 - JUnit 5
 - GitHub
 
-## Project Status
-
-The project is currently under development. Documentation will be updated as implementation and testing progress.
