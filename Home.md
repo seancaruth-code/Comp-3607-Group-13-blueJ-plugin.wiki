@@ -17,7 +17,6 @@ The BlueJ Telemetry Plugin is a Java extension designed to collect and analyze t
 - [[System Design and Design Patterns](https://github.com/seancaruth-code/Comp-3607-Group-13-blueJ-plugin/wiki/Home/System-Design-and-Design-Patterns)]
 - [[SOLID Principles](https://github.com/seancaruth-code/Comp-3607-Group-13-blueJ-plugin/wiki/Home/SOLID-Principles)]
 - [[Testing and Evaluation](https://github.com/seancaruth-code/Comp-3607-Group-13-blueJ-plugin/wiki/Home/Testing-and-Evaluation)]
-- [[Team Members and Contributions](https://github.com/seancaruth-code/Comp-3607-Group-13-blueJ-plugin/wiki/Home/Team-Members-and-Contributions)]
 
 ## Technologies
 
