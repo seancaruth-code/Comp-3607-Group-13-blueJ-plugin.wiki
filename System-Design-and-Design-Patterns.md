@@ -1,0 +1,56 @@
+# System Design and Design Patterns
+
+## Overview
+
+The BlueJ Telemetry Plugin is designed using object-oriented principles and design patterns to promote maintainability, extensibility, and separation of responsibilities.
+
+The system design documentation will include the overall class structure, relationships between classes, design pattern implementations, and the rationale for selecting each pattern.
+
+## Planned Design Patterns
+
+### Observer Pattern
+
+**Purpose:** Allow telemetry listeners to receive notifications when events occur.
+
+The Observer pattern may be used to separate event generation from event processing. This allows different components to respond to telemetry events without requiring the event source to directly depend on each component.
+
+**Expected benefit:**
+- Reduces coupling between event sources and listeners.
+- Supports adding new telemetry listeners.
+- Separates event detection from event processing.
+
+### Factory Pattern
+
+**Purpose:** Create telemetry event objects.
+
+A factory may be used to centralize the creation of telemetry events, allowing event objects to be created consistently without requiring the calling code to know the details of their construction.
+
+**Expected benefit:**
+- Centralizes object creation.
+- Reduces repeated construction logic.
+- Supports different telemetry event types.
+
+### Strategy Pattern
+
+**Purpose:** Support interchangeable approaches to processing or generating reports.
+
+The Strategy pattern may be used to separate different report-generation or telemetry-processing approaches into individual implementations.
+
+**Expected benefit:**
+- Makes processing logic easier to extend.
+- Allows implementations to be changed without modifying the code that uses them.
+- Reduces large conditional statements.
+
+## Class Diagram
+
+A class diagram showing the implemented classes, interfaces, relationships, and design patterns will be included here.
+
+## Pattern Implementation
+
+Each implemented design pattern will include:
+
+- Pattern description.
+- Classes involved.
+- Code snippets.
+- Explanation of where the pattern is used.
+- Benefits of using the pattern.
