@@ -1,0 +1,14 @@
+<html>
+<body>
+<!--StartFragment--><h1><span>Installation and Setup</span></h1><h2><span>Requirements</span></h2><p><span>The following software is required to build and develop the project:</span></p>
+Software | Version
+-- | --
+Java JDK | 25
+Apache Maven | 3.9.x or compatible
+BlueJ | 6.0.1
+Git | Current version
+Visual Studio Code | Recommended IDE
+
+<h2><span>Step 1: Clone the Repository</span></h2><p><span>Open a terminal and execute:</span></p><pre><code><span>git clone https://github.com/YOUR-USERNAME/BlueJTelemetryPlugin.git</span></code></pre><p><span>Navigate to the project folder:</span></p><pre><code><span>cd BlueJTelemetryPlugin</span></code></pre><h2><span>Step 2: Verify Java and Maven</span></h2><p><span>Execute the following commands:</span></p><pre><code><span>java -version</span></code></pre><pre><code><span>javac -version</span></code></pre><pre><code><span>mvn -version</span></code></pre><p><span>Ensure Java and Maven are installed and available from the terminal.</span></p><h2><span>Step 3: Configure the BlueJ API</span></h2><p><span>The project requires access to the BlueJ Extensions API.</span></p><p><span>Locate the BlueJ API JAR in the BlueJ installation directory. A standard Windows installation may contain it at:</span></p><pre><code><span>C:\Program Files\BlueJ\lib\bluej.jar</span></code></pre><p><span>Install the API into the local Maven repository using:</span></p><pre><code><span>mvn install:install-file -Dfile="C:\Program Files\BlueJ\lib\bluej.jar" -DgroupId=org.bluej -DartifactId=bluej -Dversion=6.0.1 -Dpackaging=jar</span></code></pre><p><span>If BlueJ is installed in a different location, update the file path accordingly.</span></p><h2><span>Step 4: Open the Project</span></h2><p><span>Open the cloned project folder in Visual Studio Code.</span></p><p><span>Ensure the project folder contains the </span><code><span>pom.xml</span></code><span> file.</span></p><h2><span>Step 5: Build the Project</span></h2><p><span>Execute:</span></p><pre><code><span>mvn clean package</span></code></pre><p><span>Maven will compile the project, run tests, and package the application.</span></p><h2><span>Troubleshooting</span></h2><h3><span>Maven cannot find the POM</span></h3><p><span>Ensure the terminal is inside the project directory containing </span><code><span>pom.xml</span></code><span>.</span></p><h3><span>Java is not recognized</span></h3><p><span>Ensure the JDK is installed and configured in the system PATH.</span></p><h3><span>BlueJ dependency cannot be resolved</span></h3><p><span>Ensure the BlueJ API JAR exists at the specified location and was installed into the local Maven repository successfully.</span></p><!--EndFragment-->
+</body>
+</html>
