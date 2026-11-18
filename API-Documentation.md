@@ -10,37 +10,4 @@ The package structure will be documented as implementation progresses.
 
 ## Class Documentation
 
-Each class will be documented using JavaDoc.
-
-JavaDoc descriptions will include:
-
-- Class purpose.
-- Method functionality.
-- Parameters.
-- Return values.
-- Exceptions where applicable.
-
-## Example JavaDoc Format
-
-```java
-/**
- * Represents a telemetry event generated during a BlueJ session.
- *
- * @author BlueJ Telemetry Plugin Team
- */
-public class TelemetryEvent {
-
-    /**
-     * Returns the event information.
-     *
-     * @return the event information
-     */
-    public String getEventType() {
-        // Implementation
-    }
-}
-```
-
-## Class Documentation
-
 Detailed documentation for individual classes, including attributes, constructors, methods, relationships, and responsibilities, will be added as the implementation is completed.
