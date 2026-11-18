@@ -10,14 +10,14 @@ The BlueJ Telemetry Plugin is a Java extension designed to collect and analyze t
 
 ## Wiki Navigation
 
-- [[Project Introduction](https://github.com/seancaruth-code/Comp-3607-Group-13-blueJ-plugin/wiki/Home/Project-Introduction)](Project-Introduction)
-- [[Installation and Setup](https://github.com/seancaruth-code/Comp-3607-Group-13-blueJ-plugin/wiki/Home/Installation-and-Setup)](Installation-and-Setup)
-- [[How to Run the Plugin](https://github.com/seancaruth-code/Comp-3607-Group-13-blueJ-plugin/wiki/Home/How-to-Run-the-Plugin)](How-to-Run-the-Plugin)
-- [[API Documentation](https://github.com/seancaruth-code/Comp-3607-Group-13-blueJ-plugin/wiki/Home/API-Documentation)](API-Documentation)
-- [[System Design and Design Patterns](https://github.com/seancaruth-code/Comp-3607-Group-13-blueJ-plugin/wiki/Home/System-Design-and-Design-Patterns)](System-Design-and-Design-Patterns)
-- [[SOLID Principles](https://github.com/seancaruth-code/Comp-3607-Group-13-blueJ-plugin/wiki/Home/SOLID-Principles)](SOLID-Principles)
-- [[Testing and Evaluation](https://github.com/seancaruth-code/Comp-3607-Group-13-blueJ-plugin/wiki/Home/Testing-and-Evaluation)](Testing-and-Evaluation)
-- [[Team Members and Contributions](https://github.com/seancaruth-code/Comp-3607-Group-13-blueJ-plugin/wiki/Home/Team-Members-and-Contributions)](Team-Members-and-Contributions)
+- [[Project Introduction](https://github.com/seancaruth-code/Comp-3607-Group-13-blueJ-plugin/wiki/Home/Project-Introduction)]
+- [[Installation and Setup](https://github.com/seancaruth-code/Comp-3607-Group-13-blueJ-plugin/wiki/Home/Installation-and-Setup)]
+- [[How to Run the Plugin](https://github.com/seancaruth-code/Comp-3607-Group-13-blueJ-plugin/wiki/Home/How-to-Run-the-Plugin)]
+- [[API Documentation](https://github.com/seancaruth-code/Comp-3607-Group-13-blueJ-plugin/wiki/Home/API-Documentation)]
+- [[System Design and Design Patterns](https://github.com/seancaruth-code/Comp-3607-Group-13-blueJ-plugin/wiki/Home/System-Design-and-Design-Patterns)]
+- [[SOLID Principles](https://github.com/seancaruth-code/Comp-3607-Group-13-blueJ-plugin/wiki/Home/SOLID-Principles)]
+- [[Testing and Evaluation](https://github.com/seancaruth-code/Comp-3607-Group-13-blueJ-plugin/wiki/Home/Testing-and-Evaluation)]
+- [[Team Members and Contributions](https://github.com/seancaruth-code/Comp-3607-Group-13-blueJ-plugin/wiki/Home/Team-Members-and-Contributions)]
 
 ## Technologies
 
