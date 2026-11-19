@@ -6,6 +6,38 @@ The BlueJ Telemetry Plugin is designed using object-oriented principles and desi
 
 The system design documentation will include the overall class structure, relationships between classes, design pattern implementations, and the rationale for selecting each pattern.
 
+## Overall class diagram
+
+```mermaid
+classDiagram
+    class BlueJExtension
+    class ObserverSubject
+    class Observer
+    class ObserverManager
+    class CompilationStatistics
+    class TelemetryEvent
+    class TelemetryEventFactory
+    class ExportStrategy
+    class EventExporter
+    class SessionReport
+    class SessionStatistics
+    class PdfReportGenerator
+    class SessionJsonReportGenerator
+
+    BlueJExtension --> ObserverSubject
+    BlueJExtension --> ObserverManager
+    BlueJExtension --> TelemetryEventFactory
+    BlueJExtension --> SessionReport
+    ObserverSubject --> Observer
+    ObserverManager ..|> Observer
+    CompilationStatistics ..|> Observer
+    TelemetryEventFactory ..> TelemetryEvent
+    EventExporter --> ExportStrategy
+    SessionReport --> SessionStatistics
+    PdfReportGenerator --> SessionReport
+    SessionJsonReportGenerator --> SessionReport
+```
+
 ## Planned Design Patterns
 
 ### Observer Pattern
