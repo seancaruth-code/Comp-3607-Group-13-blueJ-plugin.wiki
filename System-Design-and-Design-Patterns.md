@@ -87,6 +87,27 @@ The Observer pattern may be used to separate event generation from event process
 - Separates event detection from event processing.
 
 ### Factory Pattern
+## Factory Method pattern
+
+**Implementation references:** abstract `TelemetryEventFactory.createEvent`, overridden by `CompilationEventFactory`, `ClassEventFactory`, `EditorEventFactory`, `ExecutionEventFactory`, and `ProjectEventFactory`.
+
+**Code contributor(s):** Sean Caruth
+
+```java
+TelemetryEventFactory factory =
+    new CompilationEventFactory(false, 350L, "Missing semicolon");
+TelemetryEvent event = factory.createEvent();
+```
+
+```mermaid
+classDiagram
+    TelemetryEventFactory <|-- CompilationEventFactory
+    TelemetryEventFactory <|-- ClassEventFactory
+    TelemetryEventFactory <|-- EditorEventFactory
+    TelemetryEventFactory <|-- ExecutionEventFactory
+    TelemetryEventFactory <|-- ProjectEventFactory
+    TelemetryEventFactory ..> TelemetryEvent : createEvent()
+```
 
 **Purpose:** Create telemetry event objects.
 
@@ -97,7 +118,34 @@ A factory may be used to centralize the creation of telemetry events, allowing e
 - Reduces repeated construction logic.
 - Supports different telemetry event types.
 
-### Strategy Pattern
+## Strategy pattern
+
+**Implementation references:** `ExportStrategy.export` and `getFileExtension`; `EventExporter.setStrategy`, `getStrategy`, `export`, and `exportToFile`; `JsonExportStrategy`, `CsvExportStrategy`, and `TextExportStrategy`.
+
+**Code contributor(s):** Elijah Taylor
+
+```java
+EventExporter exporter = new EventExporter(new JsonExportStrategy());
+String json = exporter.export(events);
+exporter.setStrategy(new CsvExportStrategy());
+```
+
+```mermaid
+classDiagram
+    class ExportStrategy {
+        <<interface>>
+        export(List~TelemetryEvent~)
+        getFileExtension()
+    }
+    class EventExporter
+    class JsonExportStrategy
+    class CsvExportStrategy
+    class TextExportStrategy
+    EventExporter --> ExportStrategy : active strategy
+    JsonExportStrategy ..|> ExportStrategy
+    CsvExportStrategy ..|> ExportStrategy
+    TextExportStrategy ..|> ExportStrategy
+```
 
 **Purpose:** Support interchangeable approaches to processing or generating reports.
 
@@ -108,16 +156,3 @@ The Strategy pattern may be used to separate different report-generation or tele
 - Allows implementations to be changed without modifying the code that uses them.
 - Reduces large conditional statements.
 
-## Class Diagram
-
-A class diagram showing the implemented classes, interfaces, relationships, and design patterns will be included here.
-
-## Pattern Implementation
-
-Each implemented design pattern will include:
-
-- Pattern description.
-- Classes involved.
-- Code snippets.
-- Explanation of where the pattern is used.
-- Benefits of using the pattern.
