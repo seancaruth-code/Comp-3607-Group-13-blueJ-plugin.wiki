@@ -40,10 +40,18 @@ Coverage results will be documented once the testing and coverage tools have bee
 
 ## Test Results
 
-The test results, including the number of tests executed, passed tests, failed tests, and coverage percentage, will be documented here.
+| Item | Verified value |
+|---|---|
+| Date of run | `2026-11-19` |
+| Java version | `21.0.13` |
+| Maven version | `3.10.0` |
+| Command | `mvn '-Dbluej.installation=C:/Program Files/BlueJ' clean verify` |
+| Tests run | `97` |
+| Failures | `0` |
+| Errors | `0` |
+| Skipped | `0` |
+| Build result | `BUILD SUCCESS` |
+| Instruction coverage | `88.0%` |
 
-## Evaluation
 
-The plugin will be evaluated through automated unit testing and practical testing within BlueJ.
 
-Testing will verify that telemetry information is collected correctly and that the expected outputs are generated.
