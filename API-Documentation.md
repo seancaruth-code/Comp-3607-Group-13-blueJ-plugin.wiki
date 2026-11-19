@@ -6,7 +6,16 @@ The plugin is implemented using Java and the BlueJ Extensions API. The applicati
 
 ## Package Structure
 
-The package structure will be documented as implementation progresses.
+Package | Responsibility |
+|---|---|
+| `bluej` | BlueJ extension integration |
+| `events` | Telemetry event models |
+| `factory` | Creation of telemetry event objects  |
+| `observer` | Event distribution and history |
+| `editor` | Active/idle interval estimation |
+| `statistics` | Compilation statistics, success rates and error frequency |
+| `report` | Session snapshots, report calculations and JSON/PDF generation |
+| `strategy` | Interchangeable event export formats
 
 ## Class Documentation
 
