@@ -2,6 +2,7 @@
 
 ### Introduction
 - [[Home]]
+- [[Project details]]
 - [[Team Information]]
 
 ### Setup & Usage
