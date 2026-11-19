@@ -38,9 +38,44 @@ classDiagram
     SessionJsonReportGenerator --> SessionReport
 ```
 
-## Planned Design Patterns
+## Implemented Design Patterns
 
-### Observer Pattern
+## Observer pattern
+
+**Implementation references:** `Observer.onEvent`; `ObserverSubject.addObserver`, `removeObserver`, and `notifyObservers`; `ObserverManager.onEvent`; and `CompilationStatistics.onEvent`. `BlueJExtension` publishes events through `ObserverSubject`.
+
+**Code contributor(s):** Sean Caruth
+
+```java
+telemetrySubject.addObserver(observerManager);
+telemetrySubject.addObserver(compilationStatistics);
+telemetrySubject.notifyObservers(factory.createEvent());
+```
+
+
+```mermaid
+classDiagram
+    class Observer {
+        <<interface>>
+        onEvent(TelemetryEvent)
+    }
+    class ObserverSubject {
+        addObserver(Observer)
+        removeObserver(Observer)
+        notifyObservers(TelemetryEvent)
+    }
+    class ObserverManager {
+        onEvent(TelemetryEvent)
+        getEvents()
+    }
+    class CompilationStatistics {
+        onEvent(TelemetryEvent)
+        getErrorFrequency()
+    }
+    ObserverSubject o--> Observer : notifies
+    ObserverManager ..|> Observer
+    CompilationStatistics ..|> Observer
+```
 
 **Purpose:** Allow telemetry listeners to receive notifications when events occur.
 
