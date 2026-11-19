@@ -37,3 +37,7 @@ Once the extension is loaded, verify that the telemetry functionality is operati
 The expected functionality includes telemetry collection, JSON output generation, and report generation.
 
 *Note: The final installation directory and loading instructions will be confirmed after the plugin has been successfully tested in BlueJ.*
+
+## Manual export from BlueJ
+
+Use **Tools > Telemetry Reports > Export JSON Report** or **Export PDF Report**. The file chooser appends `.json` or `.pdf` when the chosen filename does not already have the matching extension and reports success or failure through a dialog.
