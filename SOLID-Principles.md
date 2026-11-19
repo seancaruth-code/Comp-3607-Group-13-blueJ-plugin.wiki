@@ -20,11 +20,15 @@ For example, additional telemetry event types should be supported without requir
 
 Implementations of interfaces or parent classes should be usable wherever the parent type is expected without breaking the system's behavior.
 
+For example, Concrete export strategies implement the same ExportStrategy interface and can be substituted where that interface is expected
+
 ## Interface Segregation Principle (ISP)
 
 Interfaces should be designed around the functionality required by their users.
 
 Components should not be required to implement methods they do not need.
+
+For example, Observer and ExportStrategy are small interfaces with focused responsibilities.
 
 ## Dependency Inversion Principle (DIP)
 
@@ -32,6 +36,3 @@ High-level components should depend on abstractions rather than directly dependi
 
 For example, telemetry-processing components may depend on event-processing interfaces rather than specific concrete classes.
 
-## Application to the Project
-
-Specific code examples demonstrating how each SOLID principle is followed will be included after implementation.
