@@ -17,6 +17,4 @@ Package | Responsibility |
 | `report` | Session snapshots, report calculations and JSON/PDF generation |
 | `strategy` | Interchangeable event export formats
 
-## Class Documentation
 
-Detailed documentation for individual classes, including attributes, constructors, methods, relationships, and responsibilities, will be added as the implementation is completed.
