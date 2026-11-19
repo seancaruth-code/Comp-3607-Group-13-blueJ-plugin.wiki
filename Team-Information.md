@@ -13,8 +13,8 @@
 | Telemetry event models | `events/*.java` | **Sean Caruth** |
 | Event factories | `factory/*.java` | **Sean Caruth** | 
 | Observer/event distribution | `observer/*.java` | **Sean Caruth** |
-| Editor activity tracking | `editor/EditorActivityTracker.java` | `[AUTHORSHIP TO VERIFY]` | 
-| Compilation statistics | `statistics/CompilationStatistics.java` | `[AUTHORSHIP TO VERIFY]` |
+| Editor activity tracking | `editor/EditorActivityTracker.java` | **Sean Caruth and Elijah Taylor** | 
+| Compilation statistics | `statistics/CompilationStatistics.java` | **Sean Caruth** |
 | Session reports and metrics | `report/*.java` | **Elijah Taylor** |
 | Export strategies | `strategy/*.java` | **Elijah Taylor** |
 | Automated tests | `src/test/java/...` | **Sean Caruth and Elijah Taylor** |
