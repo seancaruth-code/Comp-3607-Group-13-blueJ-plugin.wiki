@@ -1,8 +1,8 @@
 ## BlueJ Telemetry Plugin
 
-### Project
+### Introduction
 - [[Home]]
-- [[Project Introduction]]
+- [[Team Information]]
 
 ### Setup & Usage
 - [[Installation and Setup]]
